@@ -51,3 +51,10 @@ Default vocabulary: the five canonical role names used as-is. See `docs/agents/t
 ### Domain docs
 
 Single-context: one `CONTEXT.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Rules for agents
+
+AI agents and automated sessions working in this repo keep to these, on top of everything above.
+
+- Tests must pass, and a change bumps the version and the changelog in the same PR. React 18 and 19 support must stay.
+- Never publish to npm. The PR states the new version and, under "After merge", the publish step for the owner.
